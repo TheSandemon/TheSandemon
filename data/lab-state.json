@@ -1,14 +1,10 @@
 {
-  "active_days": 110,
+  "active_days": 109,
   "activity": "SLEEPING",
   "condition": "STABLE",
   "contributions_24h": 0,
   "contributions_7d": 0,
   "days": [
-    {
-      "count": 4,
-      "date": "2026-06-03"
-    },
     {
       "count": 4,
       "date": "2026-06-04"
@@ -740,9 +736,13 @@
     {
       "count": 0,
       "date": "2026-12-03"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-04"
     }
   ],
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "focus": "I-HAVE-ADHD",
   "log": [
     "12-02 STAR      I-HAVE-ADHD"
@@ -751,18 +751,18 @@
   "machines": [
     {
       "energy": 4,
-      "label": "I-HAVE-ADHD",
-      "language": "MIXED",
-      "last_active": "2026-12-02",
-      "repo": "i-have-adhd",
+      "label": "THE LAB",
+      "language": "PYTHON",
+      "last_active": "2026-12-03",
+      "repo": "TheSandemon",
       "work": 1
     },
     {
       "energy": 4,
-      "label": "THE LAB",
-      "language": "PYTHON",
+      "label": "I-HAVE-ADHD",
+      "language": "MIXED",
       "last_active": "2026-12-02",
-      "repo": "TheSandemon",
+      "repo": "i-have-adhd",
       "work": 1
     }
   ],
@@ -770,7 +770,7 @@
   "peak_day": 142,
   "prs_7d": 0,
   "repos_touched_7d": 1,
-  "start": "2026-06-03",
-  "total_6mo": 1536,
+  "start": "2026-06-04",
+  "total_6mo": 1532,
   "workflow": "success"
 }
