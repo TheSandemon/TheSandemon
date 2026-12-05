@@ -1,14 +1,10 @@
 {
-  "active_days": 109,
+  "active_days": 108,
   "activity": "SLEEPING",
   "condition": "STABLE",
   "contributions_24h": 0,
   "contributions_7d": 0,
   "days": [
-    {
-      "count": 4,
-      "date": "2026-06-04"
-    },
     {
       "count": 20,
       "date": "2026-06-05"
@@ -740,9 +736,13 @@
     {
       "count": 0,
       "date": "2026-12-04"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-05"
     }
   ],
-  "end": "2026-12-04",
+  "end": "2026-12-05",
   "focus": "I-HAVE-ADHD",
   "log": [
     "12-02 STAR      I-HAVE-ADHD"
@@ -770,7 +770,7 @@
   "peak_day": 142,
   "prs_7d": 0,
   "repos_touched_7d": 1,
-  "start": "2026-06-04",
-  "total_6mo": 1532,
+  "start": "2026-06-05",
+  "total_6mo": 1528,
   "workflow": "success"
 }
