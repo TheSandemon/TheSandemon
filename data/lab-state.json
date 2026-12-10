@@ -6,10 +6,6 @@
   "contributions_7d": 0,
   "days": [
     {
-      "count": 0,
-      "date": "2026-06-09"
-    },
-    {
       "count": 4,
       "date": "2026-06-10"
     },
@@ -740,10 +736,14 @@
     {
       "count": 0,
       "date": "2026-12-09"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-10"
     }
   ],
-  "end": "2026-12-09",
-  "focus": "I-HAVE-ADHD",
+  "end": "2026-12-10",
+  "focus": "THE LAB",
   "log": [
     "12-02 STAR      I-HAVE-ADHD"
   ],
@@ -753,7 +753,7 @@
       "energy": 4,
       "label": "THE LAB",
       "language": "PYTHON",
-      "last_active": "2026-12-08",
+      "last_active": "2026-12-09",
       "repo": "TheSandemon",
       "work": 1
     },
@@ -766,11 +766,11 @@
       "work": 1
     }
   ],
-  "mode": "OPEN-SOURCE",
+  "mode": "RESEARCH",
   "peak_day": 142,
   "prs_7d": 0,
-  "repos_touched_7d": 1,
-  "start": "2026-06-09",
+  "repos_touched_7d": 0,
+  "start": "2026-06-10",
   "total_6mo": 1431,
   "workflow": "success"
 }
