@@ -1,14 +1,10 @@
 {
-  "active_days": 104,
+  "active_days": 103,
   "activity": "SLEEPING",
   "condition": "STABLE",
   "contributions_24h": 0,
   "contributions_7d": 0,
   "days": [
-    {
-      "count": 4,
-      "date": "2026-06-10"
-    },
     {
       "count": 0,
       "date": "2026-06-11"
@@ -740,9 +736,13 @@
     {
       "count": 0,
       "date": "2026-12-10"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-11"
     }
   ],
-  "end": "2026-12-10",
+  "end": "2026-12-11",
   "focus": "THE LAB",
   "log": [
     "12-02 STAR      I-HAVE-ADHD"
@@ -770,7 +770,7 @@
   "peak_day": 142,
   "prs_7d": 0,
   "repos_touched_7d": 0,
-  "start": "2026-06-10",
-  "total_6mo": 1431,
+  "start": "2026-06-11",
+  "total_6mo": 1427,
   "workflow": "success"
 }
