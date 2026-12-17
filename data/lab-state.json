@@ -7,10 +7,6 @@
   "days": [
     {
       "count": 0,
-      "date": "2026-06-16"
-    },
-    {
-      "count": 0,
       "date": "2026-06-17"
     },
     {
@@ -740,13 +736,15 @@
     {
       "count": 0,
       "date": "2026-12-16"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-17"
     }
   ],
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "focus": "THE LAB",
-  "log": [
-    "12-02 STAR      I-HAVE-ADHD"
-  ],
+  "log": [],
   "machine_slots": 5,
   "machines": [
     {
@@ -756,21 +754,13 @@
       "last_active": "2026-12-16",
       "repo": "TheSandemon",
       "work": 1
-    },
-    {
-      "energy": 4,
-      "label": "I-HAVE-ADHD",
-      "language": "MIXED",
-      "last_active": "2026-12-02",
-      "repo": "i-have-adhd",
-      "work": 1
     }
   ],
   "mode": "RESEARCH",
   "peak_day": 142,
   "prs_7d": 0,
   "repos_touched_7d": 0,
-  "start": "2026-06-16",
+  "start": "2026-06-17",
   "total_6mo": 1426,
   "workflow": "success"
 }
