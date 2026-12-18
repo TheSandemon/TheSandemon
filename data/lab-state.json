@@ -7,10 +7,6 @@
   "days": [
     {
       "count": 0,
-      "date": "2026-06-17"
-    },
-    {
-      "count": 0,
       "date": "2026-06-18"
     },
     {
@@ -740,9 +736,13 @@
     {
       "count": 0,
       "date": "2026-12-17"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-18"
     }
   ],
-  "end": "2026-12-17",
+  "end": "2026-12-18",
   "focus": "THE LAB",
   "log": [],
   "machine_slots": 5,
@@ -760,7 +760,7 @@
   "peak_day": 142,
   "prs_7d": 0,
   "repos_touched_7d": 0,
-  "start": "2026-06-17",
+  "start": "2026-06-18",
   "total_6mo": 1426,
   "workflow": "success"
 }
