@@ -1,14 +1,10 @@
 {
-  "active_days": 100,
+  "active_days": 99,
   "activity": "SLEEPING",
   "condition": "STABLE",
   "contributions_24h": 0,
   "contributions_7d": 0,
   "days": [
-    {
-      "count": 2,
-      "date": "2026-06-22"
-    },
     {
       "count": 0,
       "date": "2026-06-23"
@@ -740,9 +736,13 @@
     {
       "count": 0,
       "date": "2026-12-22"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-23"
     }
   ],
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "focus": "THE LAB",
   "log": [],
   "machine_slots": 5,
@@ -760,7 +760,7 @@
   "peak_day": 142,
   "prs_7d": 0,
   "repos_touched_7d": 0,
-  "start": "2026-06-22",
-  "total_6mo": 1420,
+  "start": "2026-06-23",
+  "total_6mo": 1418,
   "workflow": "success"
 }
