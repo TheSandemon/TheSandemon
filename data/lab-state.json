@@ -2,13 +2,9 @@
   "active_days": 100,
   "activity": "BUILDING",
   "condition": "STABLE",
-  "contributions_24h": 22,
+  "contributions_24h": 0,
   "contributions_7d": 22,
   "days": [
-    {
-      "count": 0,
-      "date": "2026-06-26"
-    },
     {
       "count": 8,
       "date": "2026-06-27"
@@ -740,9 +736,13 @@
     {
       "count": 22,
       "date": "2026-12-26"
+    },
+    {
+      "count": 0,
+      "date": "2026-12-27"
     }
   ],
-  "end": "2026-12-26",
+  "end": "2026-12-27",
   "focus": "THE LAB",
   "log": [],
   "machine_slots": 5,
@@ -760,7 +760,7 @@
   "peak_day": 142,
   "prs_7d": 0,
   "repos_touched_7d": 0,
-  "start": "2026-06-26",
+  "start": "2026-06-27",
   "total_6mo": 1439,
   "workflow": "success"
 }
