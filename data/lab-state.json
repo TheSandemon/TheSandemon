@@ -1,14 +1,10 @@
 {
-  "active_days": 102,
+  "active_days": 101,
   "activity": "OVERCLOCKED",
   "condition": "ENERGIZED",
-  "contributions_24h": 17,
-  "contributions_7d": 181,
+  "contributions_24h": 0,
+  "contributions_7d": 159,
   "days": [
-    {
-      "count": 142,
-      "date": "2026-07-01"
-    },
     {
       "count": 85,
       "date": "2026-07-02"
@@ -744,9 +740,13 @@
     {
       "count": 17,
       "date": "2027-01-01"
+    },
+    {
+      "count": 0,
+      "date": "2027-01-02"
     }
   ],
-  "end": "2027-01-01",
+  "end": "2027-01-02",
   "focus": "THE LAB",
   "log": [],
   "machine_slots": 5,
@@ -761,10 +761,10 @@
     }
   ],
   "mode": "RESEARCH",
-  "peak_day": 142,
+  "peak_day": 133,
   "prs_7d": 0,
   "repos_touched_7d": 0,
-  "start": "2026-07-01",
-  "total_6mo": 1479,
+  "start": "2026-07-02",
+  "total_6mo": 1337,
   "workflow": "success"
 }
